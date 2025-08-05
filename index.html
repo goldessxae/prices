@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Illustration Pricing Template</title>
+    <style>
+        :root {
+            /* Editable colors - change these to customize */
+            --primary-color: #4f46e5;
+            --secondary-color: #f9fafb;
+            --accent-color: #f59e0b;
+            --text-color: #1f2937;
+            --highlight-color: #ec4899;
+            --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: var(--font-family);
+            background-color: white;
+            color: var(--text-color);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .story-container {
+            width: 1080px;
+            height: 1920px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .illustration-section {
+            background-color: var(--secondary-color);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+            position: relative;
+        }
+
+        .illustration-container {
+            width: 100%;
+            height: 80%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .illustration-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-top: 2rem;
+            text-align: center;
+        }
+
+        .pricing-section {
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            padding: 4rem 2rem;
+        }
+
+        .price-option {
+            background-color: white;
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border: 1px solid #e5e7eb;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .price-option:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        }
+
+        .option-title {
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin: 1rem 0;
+        }
+
+        .price-description {
+            font-size: 1.1rem;
+            line-height: 1.5;
+            color: var(--text-color);
+            opacity: 0.9;
+        }
+
+        .highlight {
+            color: var(--highlight-color);
+            font-weight: 600;
+        }
+
+        .watermark {
+            position: absolute;
+            bottom: 2rem;
+            right: 2rem;
+            font-size: 0.9rem;
+            color: #9ca3af;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 1080px) {
+            .story-container {
+                width: 100%;
+                height: auto;
+                grid-template-columns: 1fr;
+            }
+            
+            .illustration-section {
+                height: 50vh;
+            }
+            
+            .pricing-section {
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="story-container">
+        <div class="illustration-section">
+            <div class="illustration-container">
+                <img src="https://i.imgur.com/NrdiDwo.png" alt="Detailed full-body digital illustration of a character with vibrant colors and fantasy elements" />
+            </div>
+            <h1 class="title">goldessxae</h1>
+        </div>
+        
+        <div class="pricing-section">
+            <div class="price-option">
+                <h2 class="option-title">FACE ONLY</h2>
+                <div class="price">60$</div>
+                <p class="price-description">
+                 +1 person + $40. <span class="highlight">Includes</span>: high-resolution digital file, 2 rounds of revisions.
+                </p>
+            </div>
+            
+            <div class="price-option">
+                <h2 class="option-title">HALF BODY</h2>
+                <div class="price">80$</div>
+                <p class="price-description">
+                    +1 person + 70$. <span class="highlight">Includes</span>: layered PSD file, basic background, 3 rounds of revisions.
+                </p>
+            </div>
+            
+            <div class="price-option">
+                <h2 class="option-title">FULL BODY</h2>
+                <div class="price">$150</div>
+                <p class="price-description">
+                    1 person + 100$. <span class="highlight">Includes</span>: layered PSD, custom background, up to 5 revisions.
+                </p>
+            </div>
+            
+            <div class="watermark">Custom Illustrations • DM for commissions</div>
+        </div>
+    </div>
+</body>
+</html>
+
